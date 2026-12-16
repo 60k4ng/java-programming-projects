@@ -1,0 +1,35 @@
+# Build and generated artifacts
+**/target/
+**/build/
+**/dist/
+**/out/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE and machine-specific files
+nbproject/private/
+nbactions.xml
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.local.properties
+*.pem
+*.key
+*.p12
+*.jks
+
+# Logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
